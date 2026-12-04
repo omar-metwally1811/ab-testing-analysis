@@ -1,0 +1,66 @@
+{
+  "users": {
+    "gate_30": 44699,
+    "gate_40": 45489
+  },
+  "outliers_removed": 1,
+  "srm_p_value": 0.0085,
+  "retention_1": {
+    "gate_30": 0.4482,
+    "gate_40": 0.4423,
+    "abs_diff_pp": -0.59,
+    "ci95_pp": [
+      -1.24,
+      0.06
+    ],
+    "relative_change_pct": -1.32,
+    "z": -1.787,
+    "p_value": 0.0739,
+    "prob_gate40_better": 0.0368
+  },
+  "retention_7": {
+    "gate_30": 0.1902,
+    "gate_40": 0.182,
+    "abs_diff_pp": -0.82,
+    "ci95_pp": [
+      -1.33,
+      -0.31
+    ],
+    "relative_change_pct": -4.3,
+    "z": -3.157,
+    "p_value": 0.0016,
+    "prob_gate40_better": 0.0009
+  },
+  "game_rounds": {
+    "median_gate_30": 17.0,
+    "median_gate_40": 16.0,
+    "mean_diff": -0.043,
+    "mean_diff_ci95": [
+      -1.35,
+      1.288
+    ],
+    "mann_whitney_p": 0.0509
+  },
+  "power": {
+    "mde_retention_7_pp": 0.74,
+    "aa_test_false_positive_rate_with_20_peeks": 0.233
+  },
+  "retention_7_by_segment_pct": {
+    "<30 rounds": {
+      "gate_30": 4.26,
+      "gate_40": 3.93
+    },
+    "30-39": {
+      "gate_30": 15.73,
+      "gate_40": 15.69
+    },
+    "40-100": {
+      "gate_30": 33.07,
+      "gate_40": 29.53
+    },
+    ">100": {
+      "gate_30": 71.38,
+      "gate_40": 71.24
+    }
+  }
+}
